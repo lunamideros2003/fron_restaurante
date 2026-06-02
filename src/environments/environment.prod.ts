@@ -1,5 +1,7 @@
 export const environment = {
   production: true,
-  apiUrl: 'http://localhost:8080/api',
-  apiBaseUrl: 'http://localhost:8080'
+  // Reemplaza estas URLs con las de tu API en producción
+  // O utiliza un script de build para inyectar variables de entorno
+  apiUrl: 'https://tu-api-en-produccion.com/api',
+  apiBaseUrl: 'https://tu-api-en-produccion.com'
 };
